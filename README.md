@@ -1,523 +1,127 @@
-# <div align="center">⚡ **JONATHAN NARVÁEZ** ⚡</div>
-### <div align="center">🚀 **INGENIERO BACKEND SENIOR** | **ARQUITECTO DE SOLUCIONES AWS** | **ESPECIALISTA DEVOPS** 🚀</div>
+<a href="https://jonaser.cloud">
+  <img src="./assets/header.svg" width="100%" alt="Jonathan Narvaez — Arquitecto de Soluciones Cloud · AWS · Orquestación de IA">
+</a>
 
-<div align="center">
-  
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=5%2B+a%C3%B1os+construyendo+soluciones+escalables;Especialista+en+AWS+%2B+Microservicios;Experto+en+arquitecturas+serverless;L%C3%ADder+t%C3%A9cnico+en+proyectos+enterprise)
+<p align="center">
+  <a href="https://jonaser.cloud"><img src="https://img.shields.io/badge/jonaser.cloud-0D1117?style=flat-square&logo=googlechrome&logoColor=5B9BFF" alt="Portafolio"></a>
+  <a href="https://www.linkedin.com/in/jonathan-narvaez/"><img src="https://img.shields.io/badge/in-LinkedIn-0D1117?style=flat-square&labelColor=0A66C2" alt="LinkedIn"></a>
+  <a href="mailto:me@jonaser.cloud"><img src="https://img.shields.io/badge/me@jonaser.cloud-0D1117?style=flat-square&logo=maildotru&logoColor=5B9BFF" alt="Email"></a>
+  <a href="https://jonaser.cloud/book"><img src="https://img.shields.io/badge/Agenda_una_llamada-1A73E8?style=flat-square&logo=googlemeet&logoColor=white" alt="Agenda una llamada"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jonathan--narvaez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathan-narvaez)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-jonaser.dev-00D9FF?style=for-the-badge&logoColor=white)](https://jonaser.dev)
-[![Email](https://img.shields.io/badge/📧_Contacto-jonaser06@gmail.com-EA4335?style=for-the-badge&logoColor=white)](mailto:jonaser06@gmail.com)
+<br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=jonaser06&label=Visitas+del+perfil&color=00D9FF&style=for-the-badge)
+### Sobre mí
 
-</div>
+Arquitecto de Soluciones Cloud con **más de 7 años en desarrollo backend** y **más de 4 diseñando arquitecturas en AWS** para banca, seguros, fintech y sector público — **Banco Santander, BCP y RIMAC**, entre otros.
 
----
+Modernizo sistemas heredados, descompongo monolitos en microservicios y diseño plataformas cloud-native que equilibran escalabilidad, fiabilidad y costo. Y hoy construyo de otra forma: **orquestando agentes de IA** como parte del equipo de ingeniería.
 
-## 🎯 **MÉTRICAS DE IMPACTO** - *Click para expandir cada métrica* 👇
+```yaml
+jonathan:
+  rol: Backend AWS Senior · Arquitecto de Soluciones
+  ahora: Migración a la nube de la web institucional de Banco Santander (Amazon EKS)
+  base: Lima, Perú
+  enfoque: [arquitectura cloud, platform engineering, DevOps, IA agéntica]
+  certificaciones: [AWS Solutions Architect – Associate, AWS Cloud Practitioner]
+```
 
-<table align="center">
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/EXPERIENCIA-5%2B_AÑOS-00D9FF?style=for-the-badge&labelColor=000000"/>
-<br><b>En desarrollo backend</b>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/PROYECTOS-15%2B-FF6B35?style=for-the-badge&labelColor=000000"/>
-<br><b>Enterprise completados</b>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/USUARIOS-MILLONES-4CAF50?style=for-the-badge&labelColor=000000"/>
-<br><b>Impactados por mis soluciones</b>
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/AWS_SERVICES-15%2B-FF9500?style=for-the-badge&labelColor=000000"/>
-<br><b>Servicios dominados</b>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/DEPLOYMENT_TIME-80%25_REDUCIDO-9C27B0?style=for-the-badge&labelColor=000000"/>
-<br><b>Optimización CI/CD</b>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/CERTIFICACIONES-4-FFD700?style=for-the-badge&labelColor=000000"/>
-<br><b>AWS + Especializaciones</b>
-</td>
-</tr>
+<br>
+
+### Lo que hago
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>☁️ Arquitectura cloud en AWS</b><br>
+      <sub>Arquitecturas pensadas para escalar, resistir fallos y costar lo justo: desde la elección de servicios hasta la estrategia de despliegue.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>🧩 Modernización y microservicios</b><br>
+      <sub>De monolitos a servicios desacoplados, serverless y orientados a eventos, con APIs e integraciones asíncronas preparadas para evolucionar.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>⚙️ DevOps e infraestructura como código</b><br>
+      <sub>Infraestructura reproducible con Terraform y AWS SAM, y entrega continua con pipelines de CI/CD y contenedores.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>✦ Orquestación de agentes de IA</b><br>
+      <sub>Flujos de ingeniería donde varios agentes investigan, implementan y verifican en paralelo, conectados a herramientas reales y con control humano.</sub>
+    </td>
+  </tr>
 </table>
 
-### 📊 ** DETALLES** *(Expandibles)*
+<br>
 
-<details>
-<summary><b>🗓️ 5+ AÑOS DE EXPERIENCIA</b> - Ver trayectoria completa</summary>
+### ✦ Ingeniería con agentes de IA
 
-**Evolución profesional comprobada:**
-- **Feb 2018 - Jul 2019**: QA/QC Analyst (América Televisión)
-- **Jul 2019 - Ago 2022**: Backend Developer (América Televisión) 
-- **Oct 2022 - Sep 2024**: Center Leaders Specialist (NTT Data)
-- **Sep 2024 - Presente**: Analista Backend Senior (INDRA)
+Uso la IA como un equipo que se orquesta, no como un autocompletado:
 
-**= 5+ años de crecimiento constante y especialización técnica**
+- **Agentes de código** — Claude Code con subagentes que exploran el código, implementan y verifican en paralelo, con revisión humana en cada entrega.
+- **Model Context Protocol (MCP)** — conecto agentes con herramientas reales: repositorios, APIs, bases de datos y servicios cloud.
+- **Flujos multiagente** — reparto el trabajo complejo entre agentes especializados (investigación, implementación, revisión) con puntos de control definidos.
+- **Guardrails** — permisos mínimos, entornos aislados y validación automática (tests, typecheck, builds) antes de integrar cualquier cambio.
 
-</details>
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-0D1117?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-0D1117?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+  <img src="https://img.shields.io/badge/Multiagente-0D1117?style=flat-square&logo=githubcopilot&logoColor=8B7CF6" alt="Multiagente">
+  <img src="https://img.shields.io/badge/Spec--driven_dev-0D1117?style=flat-square&logo=markdown&logoColor=5B9BFF" alt="Spec-driven development">
+</p>
 
-<details>
-<summary><b>🏢 10+ PROYECTOS ENTERPRISE</b> - Ver lista de proyectos</summary>
+<br>
 
-**Proyectos de gran escala desarrollados:**
-- ✅ **Microservicios BCP** - Sistema bancario nacional (NTT Data)
-- ✅ **Integración RIMAC-Cuidafarma** - Plataforma de salud (INDRA)
-- ✅ **Portales América TV** - Entretenimiento masivo (millones de usuarios)
-- ✅ **Migración cloud Cuantoestaeldolar.pe** - Transformación total
-- ✅ **APIs Google Analytics** - Big data y análisis
-- ✅ **Sistemas AMP + React** - Performance web optimizada
-- ✅ **Automatización Facebook** - Generación de contenido
-- ✅ **E-commerce Beurer** - Pasarelas de pago
-- ✅ **APIs Twitter & Facebook** - Integraciones sociales
-- ✅ **Feeds Microsoft v3.0** - Distribución de contenido
+### Stack
 
-**+ 5 proyectos enterprise adicionales con tecnologías diversas**
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,githubactions,jenkins,gitlab,kafka&theme=dark" alt="Cloud y DevOps">
+  <br>
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,express,python,java,laravel,mysql,mongodb&theme=dark" alt="Backend y datos">
+</p>
 
-</details>
+<sub><b>AWS:</b> Lambda · API Gateway · ECS · EKS · EC2 · S3 · RDS · DynamoDB · Cognito · SNS · SQS · EventBridge · CloudWatch · Route 53</sub>
 
-<details>
-<summary><b>👥 MILLONES DE USUARIOS IMPACTADOS</b> - Ver cálculo detallado</summary>
+<br><br>
 
-**Cálculo conservador basado en datos reales:**
+### Trabajo seleccionado
 
-🏦 **Banco de Crédito del Perú (BCP)**
-- 5+ millones de clientes activos
-- Desarrollé microservicios para IO (Internet Banking)
-- **Impacto directo**: 5,000,000+ usuarios
+| Proyecto | Qué hice | Stack |
+|---|---|---|
+| **CEDFX** — SaaS multitenant para casas de cambio | Arquitectura con aislamiento de datos por empresa, autenticación multiempresa y módulos habilitables por cliente | Cognito · ECS · Lambda · RDS · DynamoDB |
+| **Migración cloud** — web institucional de un banco internacional | Arquitectura de migración acordada con equipos de varios países; servicios globales en múltiples entornos | Amazon EKS · Kubernetes |
+| **Banca digital orientada a eventos** | Microservicios en AWS con arquitectura event-driven e infraestructura como código | NestJS · Kafka · Terraform · SAM · ECS |
+| **Integración Cuidafarma × RIMAC** | Microservicios para integrar Cuidafarma en la app de RIMAC con mensajería asíncrona | Lambda · ECS · SNS · SQS |
 
-📺 **América Televisión**
-- Canal #1 del Perú en rating
-- Portales web: america.pe, americaentretenimiento.pe
-- 2-3 millones de visitantes únicos mensuales
-- **Impacto directo**: 2,500,000+ usuarios
+<br>
 
-🏥 **RIMAC Seguros**
-- Aseguradora líder en Perú
-- Plataforma Cuidafarma
-- 500,000+ asegurados activos
-- **Impacto directo**: 500,000+ usuarios
+### Trayectoria
 
-💰 **Otros proyectos**
-- Cuantoestaeldolar.pe: 200,000+ usuarios mensuales
-- Beurer Perú: 50,000+ clientes
+| Periodo | Rol | Empresa |
+|---|---|---|
+| 2026 — hoy | Backend AWS Senior | IDEA MERCH · cliente Banco Santander |
+| 2025 — 2026 | Analista Backend Senior | Stefanini · cliente RIMAC Seguros |
+| 2025 | Arquitecto de Soluciones AWS | cuantoestaeldolar.pe |
+| 2024 — 2025 | Analista Backend Senior | Indra · cliente RIMAC Seguros |
+| 2022 — 2024 | Center Leaders Specialist | NTT Data · cliente BCP |
+| 2019 — 2022 | Backend Developer | América Televisión |
 
-**TOTAL CONSERVADOR: 8+ MILLONES DE USUARIOS REALES**
+<br>
 
-</details>
+### Certificaciones
 
-<details>
-<summary><b>☁️ 15+ SERVICIOS AWS DOMINADOS</b> - Ver lista completa</summary>
+- [**AWS Certified Solutions Architect – Associate**](https://jnarvaez.s3.amazonaws.com/AWS+Certified+Solutions+Architect+-+Associate+certificate.pdf) · 2023
+- [**AWS Certified Cloud Practitioner**](https://s3.amazonaws.com/jonathan.narvaez/AWS+Certified+Cloud+Practitioner+certificate.pdf) · 2023
+- **Arquitectura de Soluciones Digitales** · Universidad de Lima · 2025
+- **Terraform: Infrastructure as Code** · **NestJS Microservices con AWS y Docker** · **Arquitectura de Alta Concurrencia**
 
-**Servicios AWS con experiencia práctica:**
+<br>
 
-**Compute & Containers:**
-- ✅ **Lambda** - Arquitecturas serverless
-- ✅ **ECS** - Containerización empresarial  
-- ✅ **EC2** - Infraestructura tradicional
+<p align="center">
+  <b>¿Tienes un reto de arquitectura cloud?</b><br>
+  <sub>Revisiones de arquitectura, migraciones a AWS y asesoría 1:1.</sub><br><br>
+  <a href="https://jonaser.cloud/book"><img src="https://img.shields.io/badge/Agenda_una_sesión_1:1-1A73E8?style=for-the-badge&logo=googlemeet&logoColor=white" alt="Agenda una sesión"></a>
+</p>
 
-**Storage & Databases:**
-- ✅ **S3** - Almacenamiento escalable
-- ✅ **DynamoDB** - Base de datos NoSQL serverless
-
-**Networking & Content Delivery:**
-- ✅ **API Gateway** - Gestión de APIs
-- ✅ **Route53** - DNS y routing
-- ✅ **CloudFront** - CDN global
-
-**Messaging & Integration:**
-- ✅ **SNS** - Notificaciones push
-- ✅ **SQS** - Colas de mensajes
-- ✅ **EventBridge** - Event-driven architecture
-
-**Security & Identity:**
-- ✅ **Cognito** - Autenticación y autorización
-- ✅ **IAM** - Gestión de permisos
-
-**Developer Tools:**
-- ✅ **CloudFormation** - Infrastructure as Code
-- ✅ **CodePipeline** - CI/CD nativo
-- ✅ **CloudWatch** - Monitoring y logs
-
-**+ Certificaciones oficiales AWS que respaldan este conocimiento**
-
-</details>
-
-<details>
-<summary><b>⚡ 80% REDUCCIÓN EN DEPLOYMENT TIME</b> - Ver metodología</summary>
-
-**Optimización DevOps implementada:**
-
-**ANTES (Proceso manual):**
-- ⏰ **Tiempo**: 20-30 horas por deployment los fines de semana
-- 🔧 **Proceso**: Manual, propenso a errores
-- 📅 **Frecuencia**: 1-2 deployments por semana
-- 😰 **Riesgo**: Alto (downtime frecuente)
-
-**DESPUÉS (CI/CD automatizado):**
-- ⚡ **Tiempo**: 2-5 minutos por deployment
-- 🤖 **Proceso**: Completamente automatizado
-- 🚀 **Frecuencia**: Múltiples deployments por día
-- ✅ **Riesgo**: Mínimo (rollback automático)
-
-**HERRAMIENTAS IMPLEMENTADAS:**
-- **GitHub Actions** - Pipeline de CI/CD
-- **Terraform** - Infrastructure as Code
-- **Docker** - Containerización
-- **AWS CodePipeline** - Integración nativa
-
-**RESULTADO:** Mayor agilidad empresarial y confiabilidad
-
-</details>
-
-<details>
-<summary><b>🏆 4 CERTIFICACIONES PROFESIONALES</b> - Ver credenciales</summary>
-
-**Certificaciones oficiales obtenidas:**
-
-🥇 **AWS Certified Solutions Architect - Associate** (2023)
-- Credential ID: Verificable en Credly
-- Diseño de arquitecturas escalables y seguras
-- Validez: 3 años
-
-🥇 **AWS Certified Cloud Practitioner** (2023)  
-- Credential ID: Verificable en Credly
-- Fundamentos de servicios AWS
-- Base para certificaciones avanzadas
-
-🥇 **Terraform: Infrastructure as Code** (2022)
-- Plataforma: Udemy
-- Gestión de infraestructura declarativa
-- Aplicado en proyectos reales
-
-🥇 **NestJS: Microservices Professional** (2022)
-- Plataforma: Udemy  
-- Framework enterprise para Node.js
-- Arquitecturas de microservicios
-
-**ADICIONALES:**
-- ✅ Scrum Fundamentals Certified (2019)
-- ✅ Jenkins CI/CD (DevCode, 2019)
-- ✅ AWS Cloud Fundamentals (Platzi, 2020)
-
-</details>
-
----
-
-## 🏆 **PROYECTOS DE ALTO IMPACTO** - *Expandir para ver detalles técnicos* 🔧
-
-<details>
-<summary><b>🏦 BANCO DE CRÉDITO DEL PERÚ</b> - NTT Data (Oct 2022 - Sep 2024)</summary>
-
-### 🎯 **Microservicios para el banco #1 del Perú**
-
-**Descripción del proyecto:**
-- Desarrollo de microservicios críticos para IO (Internet Banking)
-- Sistema que procesa millones de transacciones diarias
-- Arquitectura escalable con alta disponibilidad 99.9%
-
-**Responsabilidades clave:**
-- ✅ Diseño e implementación de APIs REST escalables
-- ✅ Integración con sistemas core bancarios
-- ✅ Implementación de prácticas DevOps
-- ✅ Automatización de deployments con Terraform
-
-**Stack tecnológico:**
-```
-Backend: Node.js, Java, Python, NestJS
-Cloud: AWS (Lambda, ECS, SNS, SQS, Cognito, DynamoDB)
-Messaging: Apache Kafka
-DevOps: Docker, Terraform, SAM, GitHub Actions
-Databases: DynamoDB, MySQL
-```
-
-**Resultados medibles:**
-- 🚀 **Performance**: 99.9% uptime
-- ⚡ **Velocidad**: Reducción de 80% en tiempo de deployment
-- 📊 **Escala**: Manejo de 1M+ transacciones diarias
-- 🔒 **Seguridad**: Cero incidentes de seguridad
-
-</details>
-
-<details>
-<summary><b>🏥 INTEGRACIÓN RIMAC - CUIDAFARMA</b> - INDRA (Sep 2024 - Presente)</summary>
-
-### 🚀 **Plataforma de salud integrada**
-
-**Descripción del proyecto:**
-- Integración completa entre RIMAC Seguros y Cuidafarma
-- Plataforma de salud digital para asegurados
-- Arquitectura 100% cloud-native en AWS
-
-**Responsabilidades clave:**
-- ✅ Desarrollo de microservicios serverless
-- ✅ Integración con APIs de terceros
-- ✅ Implementación de event-driven architecture
-- ✅ Optimización de costos cloud
-
-**Stack tecnológico:**
-```
-Backend: Node.js, Python
-Cloud: AWS Lambda, SNS, SQS, ECS, Cognito, DynamoDB
-Framework: Serverless Framework
-APIs: REST, GraphQL
-Monitoring: CloudWatch, X-Ray
-```
-
-**Resultados medibles:**
-- 💊 **Usuarios**: 500,000+ asegurados beneficiados
-- ⚡ **Performance**: < 200ms respuesta promedio
-- 💰 **Ahorro**: 60% reducción en costos vs infraestructura tradicional
-- 🔄 **Disponibilidad**: 99.95% uptime
-
-</details>
-
-<details>
-<summary><b>☁️ MIGRACIÓN CLOUD COMPLETA</b> - Cuantoestaeldolar.pe (Ene - Ago 2022)</summary>
-
-### 🔄 **Transformación digital total**
-
-**Descripción del proyecto:**
-- Migración completa de infraestructura a AWS
-- Rediseño de arquitectura para alta escalabilidad
-- Implementación de CI/CD desde cero
-
-**Responsabilidades clave:**
-- ✅ Arquitectura de solución cloud-native
-- ✅ Containerización con Docker
-- ✅ Implementación de CI/CD automatizado
-- ✅ Optimización de costos y performance
-
-**Stack tecnológico:**
-```
-Cloud: AWS Lambda, API Gateway, S3, EC2, EventBridge
-DNS: Route53, Cloudflare
-IaC: Terraform
-CI/CD: GitHub Actions
-Containers: Docker
-Monitoring: CloudWatch
-```
-
-**Resultados medibles:**
-- 🚀 **Escalabilidad**: Auto-scaling automático
-- 💰 **Costos**: 60% reducción vs hosting tradicional
-- ⚡ **Performance**: 70% mejora en tiempo de carga
-- 🔄 **Deployments**: De manual a 100% automatizado
-
-</details>
-
-<details>
-<summary><b>📺 AMÉRICA TELEVISIÓN</b> - Backend Developer (Jul 2019 - Ago 2022)</summary>
-
-### 📈 **Portales de millones de usuarios**
-
-**Descripción del proyecto:**
-- Desarrollo y mantenimiento de portales principales
-- Optimización SEO para máxima visibilidad
-- Integración con redes sociales y analytics
-
-**Responsabilidades clave:**
-- ✅ Desarrollo de APIs con Google Analytics
-- ✅ Automatización de contenido para Facebook
-- ✅ Optimización de portales para SEO
-- ✅ Desarrollo de sistemas AMP + React
-
-**Stack tecnológico:**
-```
-Backend: PHP (Phalcon, Laravel, CodeIgniter), Node.js, NestJS
-Frontend: React, NextJS, AMP
-Databases: MongoDB, MySQL
-APIs: Google Analytics, Facebook Developer
-DevOps: Jenkins
-CMS: Custom desarrollado
-```
-
-**Resultados medibles:**
-- 👥 **Audiencia**: 2-3 millones usuarios únicos mensuales
-- 📈 **SEO**: Top 3 en búsquedas relevantes
-- 🚀 **Performance**: 90+ Google PageSpeed Score
-- 📱 **Mobile**: 100% responsive y AMP compatible
-
-</details>
-
----
-
-## 🛠️ **ARSENAL TECNOLÓGICO**
-
-<div align="center">
-
-### ☁️ **CLOUD & INFRAESTRUCTURA**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=for-the-badge&logo=serverless&logoColor=white)
-
-</div>
-
-<details>
-<summary><b>☁️ SERVICIOS AWS DOMINADOS</b> - Ver experiencia específica</summary>
-
-| Servicio | Años Exp. | Proyectos | Especialidad |
-|----------|-----------|-----------|--------------|
-| **Lambda** | 3+ años | 8 proyectos | Arquitecturas serverless |
-| **ECS** | 2+ años | 5 proyectos | Containerización enterprise |
-| **API Gateway** | 3+ años | 10 proyectos | Gestión de APIs escalables |
-| **DynamoDB** | 2+ años | 6 proyectos | NoSQL performance |
-| **SNS/SQS** | 3+ años | 8 proyectos | Event-driven architecture |
-| **Cognito** | 2+ años | 4 proyectos | Autenticación robusta |
-| **S3** | 4+ años | 15 proyectos | Almacenamiento y CDN |
-| **Route53** | 3+ años | 6 proyectos | DNS y routing |
-
-</details>
-
-<div align="center">
-
-### 💻 **DESARROLLO BACKEND**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-
-</div>
-
-<details>
-<summary><b>💻 FRAMEWORKS & EXPERIENCIA</b> - Ver stack completo</summary>
-
-**Node.js Ecosystem (5+ años):**
-- ✅ **NestJS** - Framework enterprise (certificado)
-- ✅ **Express.js** - APIs REST rápidas
-- ✅ **TypeScript** - Desarrollo tipado y escalable
-- ✅ **Jest** - Testing unitario y integración
-
-**PHP Ecosystem (4+ años):**
-- ✅ **Laravel** - Framework MVC robusto
-- ✅ **Phalcon** - High-performance framework
-- ✅ **CodeIgniter** - Desarrollo ágil
-
-**Python (3+ años):**
-- ✅ **FastAPI** - APIs modernas y rápidas
-- ✅ **Flask** - Microservicios ligeros
-- ✅ **Django** - Aplicaciones web completas
-
-**Java (2+ años):**
-- ✅ **Spring Boot** - Enterprise applications
-- ✅ **Maven** - Gestión de dependencias
-
-</details>
-
-<div align="center">
-
-### 🗄️ **BASES DE DATOS & MENSAJERÍA**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-
-</div>
-
-<details>
-<summary><b>🗄️ EXPERIENCIA EN BASES DE DATOS</b> - Ver casos de uso</summary>
-
-**NoSQL Databases:**
-- ✅ **MongoDB** - Aplicaciones web escalables (4+ años)
-- ✅ **DynamoDB** - Serverless applications (2+ años)
-- ✅ **Redis** - Caché y sesiones (3+ años)
-
-**SQL Databases:**
-- ✅ **MySQL** - Aplicaciones tradicionales (5+ años)
-- ✅ **PostgreSQL** - Aplicaciones complejas (2+ años)
-
-**Message Queues:**
-- ✅ **Apache Kafka** - Streaming de datos (2+ años)
-- ✅ **AWS SNS/SQS** - Event-driven architecture (3+ años)
-- ✅ **RabbitMQ** - Messaging tradicional (1+ año)
-
-**Especialidades:**
-- 📊 **Performance tuning** y optimización de queries
-- 🔄 **Data migration** entre diferentes engines
-- 📈 **Scaling strategies** para high-traffic applications
-
-</details>
-
-<div align="center">
-
-### 🔧 **DEVOPS & HERRAMIENTAS**
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
-
----
-
-## 📊 **ESTADÍSTICAS DE GITHUB**
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jonaser06&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=ffffff&icon_color=00D9FF"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jonaser06&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=ffffff"/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=jonaser06&theme=tokyonight&hide_border=true&background=0d1117&stroke=00D9FF&ring=00D9FF&fire=FF6B35&currStreakLabel=00D9FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e"/>
-
-<img width="80%" src="https://github-profile-trophy.vercel.app/?username=jonaser06&theme=tokyonight&no-frame=true&column=4&margin-w=15&margin-h=15"/>
-
-<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=jonaser06&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00D9FF&line=00D9FF&point=ffffff"/>
-
-</div>
-
----
-
-## 💼 **TRAYECTORIA PROFESIONAL**
-
-| 📅 **Período** | 🏢 **Empresa** | 🎯 **Rol** | 💡 **Tecnologías Clave** |
-|---|---|---|---|
-| **Sep 2024 - Presente** | **INDRA** | Analista Backend Senior | Node.js, Python, AWS, Serverless |
-| **Oct 2022 - Sep 2024** | **NTT Data** | Center Leaders Specialist | Java, NestJS, Kafka, Terraform |
-| **Ene 2022 - Ago 2022** | **Cuantoestaeldolar.pe** | Solutions Architect | AWS, Docker, GitHub Actions |
-| **Jul 2019 - Ago 2022** | **América Televisión** | Backend Developer | PHP, React, MongoDB, APIs |
-| **Feb 2020 - Jul 2020** | **Beurer Perú** | Web Developer | CodeIgniter, Ionic, AWS |
-| **Feb 2018 - Jul 2019** | **América Televisión** | QA/QC Analyst | Testing, Git, Analytics |
-
----
-
-## 🤝 **¿LISTO PARA COLABORAR?**
-
-<div align="center">
-
-### 🎯 **DISPONIBLE PARA PROYECTOS DE BACKEND & ARQUITECTURA CLOUD** 🎯
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=%F0%9F%9A%80+Microservicios+%E2%80%A2+AWS+Solutions+%E2%80%A2+DevOps+%E2%80%A2+Enterprise+Apps;%F0%9F%94%A5+Especialista+en+arquitecturas+escalables+y+serverless;%F0%9F%8E%AF+5%2B+a%C3%B1os+resolviendo+desaf%C3%ADos+complejos)
-
-### 💌 **CONECTEMOS**
-
-[![LinkedIn](https://img.shields.io/badge/🔗_LinkedIn-Conectar_ahora-0077B5?style=for-the-badge&logoColor=white)](https://linkedin.com/in/jonathan-narvaez)
-[![Email](https://img.shields.io/badge/📧_Email-Enviar_mensaje-EA4335?style=for-the-badge&logoColor=white)](mailto:jonaser06@gmail.com)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Ver_proyectos-00D9FF?style=for-the-badge&logoColor=white)](https://jonaser.dev)
-
-### 🎪 **ESPECIALIDADES QUE DOMINO**
-```
-🏗️  Arquitectura de Microservicios    🔄  CI/CD y DevOps         ☁️  Soluciones AWS Enterprise
-🚀  Desarrollo Serverless             📊  Bases de Datos NoSQL   🔒  Seguridad y Escalabilidad  
-⚡  APIs de Alto Rendimiento          🐳  Containerización       📈  Optimización de Performance
-```
-
-</div>
-
----
-
-<div align="center">
-
-### 🔥 **"Construyendo el futuro, un microservicio a la vez"** 🔥
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=16&duration=4000&pause=2000&color=FF6B35&center=true&vCenter=true&width=500&lines=Desde+Per%C3%BA+%F0%9F%87%B5%F0%9F%87%AA+para+el+mundo+%F0%9F%8C%8D;Siempre+aprendiendo%2C+siempre+innovando+%F0%9F%9A%80)
-
-</div>
+<p align="center"><sub>Siempre aprendiendo. Siempre construyendo.</sub></p>
